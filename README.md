@@ -8,14 +8,6 @@
 
 ---
 
-## 👥 Group Members
-| Name | Roll No |
-|------|---------|
-| Zoya Shoaib | 249550 |
-| Swail Kasher | — |
-
----
-
 ## 📌 Project Overview
 
 SWIFT BANK ATM is a **fully functional ATM simulation** built using **x86-64 Linux Assembly Language (NASM)**. Unlike typical ATM simulations built in high-level languages, every core banking operation in this project is implemented at the **CPU instruction level** — using registers, memory segments, and system calls directly.
@@ -185,3 +177,4 @@ Department of Computer Science
 ---
 
 *Built with ❤️ using pure Assembly Language*
+MADE BY ZOYEE
